@@ -1,0 +1,39 @@
+body {
+  background-color: lightgrey;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: darkblue;
+  text-decoration: underline;
+  text-align: center;
+}
+
+h2 {
+  color: teal;
+}
+
+strong {
+  background-color: lightgrey;
+  color: red;
+}
+
+.alert-box {
+  background-color: lightblue;
+  color: ;
+  font-weight: bold;
+  border: 2px solid black
+}
+
+.list-box {
+  
+  margin: 10px;
+  border: 3px dotted black;
+  border-radius: 10px;
+  box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.3);
+} 
+
+
+.hobbies { 
+  background-color: #FFF5D1;
+}
